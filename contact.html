@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio</title>
+
+        <style>
+            *
+            {
+                margin:0;
+                padding:0;
+                color: #F5EFE6;
+                box-sizing:border-box;
+                font-family: 'Playfair Display', serif;
+            }
+
+            body
+            {
+                background-color: #4E5B45;
+            }
+
+            .slidebar
+            {
+                width:100%;
+                background-color:#00000042;
+                border: #b3b3b3;
+                padding:15px 40px;
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+            }
+
+            .logo
+            {
+                font-size:40px;
+                font-weight:bold;
+            }
+
+            .logo a 
+            {
+                text-decoration: none;
+            }
+
+            .links a
+            {
+                text-decoration: none;
+                margin-left:25px;
+                font-size:16px;
+            }
+
+            .links a:hover
+            {
+                color:rgba(0, 0, 0, 0.455);
+            }
+
+            .container
+            {
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .card 
+            {
+                width: 90%;
+                max-width: 1000px;
+                font-size: 30px;
+                background: #5F6F52;
+                border-radius: 20px;
+                padding: 40px 20px;
+                text-align: center;
+                animation: slideUp 1s ease-out;
+                word-break: break-all;
+            }
+
+            .container h1 
+            {
+                font-size: 40px;
+                margin-bottom: 25px;
+            }
+
+            .card a 
+            {
+                text-decoration: none;
+            }
+
+            .card p
+            {
+                margin: 15px;
+            }
+            
+            @keyframes slideUp 
+            {
+                from { opacity: 0; transform: translateY(40px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+
+            footer 
+            {
+                text-align: center;
+                padding: 15px;
+                margin-top: 40px;
+            }
+
+            
+        </style>
+    </head>
+    <body>
+
+    <div class = "slidebar">
+        <div class = "logo" ><a href = "index.html">Portfolio</a></div>
+        <div class = "links">
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">My Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <section class="container">
+        <h1>Contact</h1>
+        <div class="card">
+            <p>Email: <a href="mailto:yourname@example.com">Chunduri.Hymavathy@klh.edu.in</a></p>
+            <p>Phone: +91 79977 99288</p>
+            <p>GitHub: <a href="https://github.com/hymavathy-chunduri" target="_blank">github.com/hymavathy-chunduri</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy;  Hymavathy Chunduri</p>
+    </footer>
+</body>
+</html>

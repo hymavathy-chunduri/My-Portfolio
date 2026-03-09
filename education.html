@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio</title>
+
+        <style>
+            *
+            {
+                margin:0;
+                padding:0;
+                color:#F5EFE6;
+                box-sizing:border-box;
+                font-family: 'Playfair Display', serif;
+            }
+
+            body 
+            {
+                background-color: #4E5B45;
+            }
+            .slidebar
+            {
+                width:100%;
+                background-color:#00000042;
+                border: #b3b3b3;
+                padding:15px 40px;
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+            }
+
+            .logo
+            {
+                font-size:40px;
+                font-weight:bold;
+            }
+            .logo a 
+            {
+                text-decoration: none;
+            }
+
+            .links a
+            {
+                text-decoration: none;
+                margin-left:25px;
+                font-size:16px;
+            }
+
+            .links a:hover
+            {
+                color:rgba(0, 0, 0, 0.455);
+            }
+
+            .container
+            {
+                margin: 40px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                
+            }
+
+            .card 
+            {
+                width: 90%;
+                max-width: 1000px;
+                background: #5F6F52;
+                border-radius: 20px;
+                padding: 40px 20px;
+                text-align: left;
+                animation: slideUp 1s ease-out;
+            }
+
+            .card h1 
+            {
+                font-size: 25px;
+                margin-bottom: 20px;
+            }
+
+            .card h3 
+            {
+                font-size: 20px;
+                margin-bottom: 20px;
+            }
+
+            .card p
+            {
+                font-size: 19px;
+                line-height: 2;
+                font-weight: lighter;
+            }
+            
+            .container h1 
+            {
+                font-size: 40px;
+                margin-bottom: 25px;
+            }
+            
+            @keyframes slideUp 
+            {
+                from { opacity: 0; transform: translateY(40px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+
+            footer 
+            {
+                text-align: center;
+                padding: 15px;
+                margin-top: 40px;
+            }
+
+            
+        </style>
+    </head>
+    <body>
+
+        <div class = "slidebar">
+           <div class = "logo" ><a href = "index.html">Portfolio</a></div>
+            <div class = "links">
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">My Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        
+        <section class="container">
+            <h1>Education</h1>
+            <div class="card">
+                <h1>Bachelor of Technology (B.Tech)</h1>
+                <h3>Koneru Lakshmaiah Education Foundation </h3>
+                <p>Computer Science and Engineering (CSC)</p>
+                <p>2025 - 2029</p> 
+                <p>currently studing in 1st year</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card">
+                <h1>Intermediate (12th Grade)</h1>
+                <h3>Sri Aadya Junior College</h3>
+                <p>Telangana board of intermediate education</p>
+                <p>Completed in 2025</p>
+                <p>Percentage : 91.2%</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card">
+                <h1>Secondary Education (10th Grade)</h1>
+                <h3>Barathya Vidya Bhavens Public School</h3>
+                <p>central Board of Secondary Education</p>
+                <p>Completed in 2023</p>
+                <p>Percentage : 69.5%</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy;  Hymavathy Chunduri</p>
+        </footer>
+    </body>
+</html>

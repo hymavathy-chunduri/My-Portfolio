@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio</title>
+
+        <style>
+            *
+            {
+                margin:0;
+                padding:0;
+                color: #F5EFE6;
+                box-sizing:border-box;
+                font-family: 'Playfair Display', serif;
+            }
+
+            body
+            {
+                background-color: #4E5B45;
+            }
+
+            .slidebar
+            {
+                width:100%;
+                background-color:#00000042;
+                border: #b3b3b3;
+                padding:15px 40px;
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+            }
+
+            .logo
+            {
+                font-size:40px;
+                font-weight:bold;
+            }
+
+            .logo a 
+            {
+                text-decoration: none;
+            }
+
+            .links a
+            {
+                text-decoration: none;
+                margin-left:25px;
+                font-size:16px;
+            }
+
+            .links a:hover
+            {
+                color:rgba(0, 0, 0, 0.455);
+            }
+
+            .container
+            {
+                padding: 40px 20px;
+                display: flex;
+                flex-direction: column;
+                    align-items: center;
+            }
+
+            .card 
+            {
+                width: 90%;
+                max-width: 1000px;
+                background: #5F6F52;
+                margin: 20px;
+                border-radius: 20px;
+                padding: 40px 20px;
+                text-align: left;
+                animation: slideUp 1s ease-out;
+            }
+
+            .card ol 
+            {
+                line-height: 2;
+                padding-left: 45px;
+            }
+
+            .card a
+            {
+                text-decoration: none;
+            }
+
+            .card h2
+            {
+                margin-bottom: 9px ;
+            }
+
+            .container h1 
+            {
+                margin-top: 40px;
+                font-size: 40px;
+                margin-bottom: 25px;
+            }
+
+            @keyframes slideUp 
+            {
+                from { opacity: 0; transform: translateY(40px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+
+            footer 
+            {
+                text-align: center;
+                padding: 15px;
+                margin-top: 40px;
+            }
+
+            
+        </style>
+    </head>
+    <body>
+
+    <div class = "slidebar">
+        <div class = "logo" ><a href = "index.html">Portfolio</a></div>
+        <div class = "links">
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">My Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <section class="container">
+        <h1>My Projects</h1>
+        <div class="card">
+            <h2>HTML Projects</h2>
+            <ol>
+                <li><a href = "https://zippy-licorice-4a5f4f.netlify.app/" >Animation</a></li>
+                <li><a href = "https://lustrous-sopapillas-13703d.netlify.app/">Time Table</a></li>
+                <li><a href = "https://jovial-florentine-df5ac5.netlify.app/" >Acadamic Calender</a></li>
+                <li><a href = "https://gilded-stroopwafel-f7b665.netlify.app/" >Bootstrap</a></li>
+                <li><a href = "https://velvety-dusk-c8c96f.netlify.app/" >Media Query</a></li>
+                <li><a href = "https://fastidious-cactus-a47a40.netlify.app/" >personal Profile</a></li>
+                <li><a href = "https://effortless-sopapillas-eb75e9.netlify.app/" >Temperature and Weight Conversion</a></li>
+                <li><a href = "https://resilient-madeleine-18beaa.netlify.app/" >Student Table</a></li>
+                <li><a href = "https://stirring-souffle-26a6ef.netlify.app/" >Table Demo</a></li>
+                <li><a href = "https://transcendent-kelpie-d96b80.netlify.app/" >Lists, Link & Images Project</a></li>
+                <li><a href = "https://silly-lolly-4eb31d.netlify.app/" >List creation</a></li>
+                <li><a href = "https://hilarious-pastelito-fc74dc.netlify.app/" >Learn Geeta Online</a></li>
+                <li><a href = "https://effulgent-figolla-d118c9.netlify.app/" >Semantic Tags</a></li>
+
+            </ol>
+        </div>
+
+        <div class = "card">
+            <h2>CSS Projects</h2>
+            <ol>
+                <li><a href = "https://precious-jalebi-c942dc.netlify.app/" >Music Library</a></li>
+                <li><a href = "https://joyful-baklava-ea96a8.netlify.app/" >Temperature convertions</a></li>
+                <li><a href = "https://starlit-cat-8e3e6a.netlify.app/" >Admission Form</a></li>
+                <li><a href = "https://iridescent-shortbread-1a593d.netlify.app/" >Passport Application Form</a></li>
+                <li><a href = "https://famous-beignet-1682c8.netlify.app/" >Menu Items</a></li>
+                <li><a href = "https://cerulean-travesseiro-48c213.netlify.app/" >ELP Mart Style</a></li>
+                <li><a href = "https://melodic-fox-861f09.netlify.app/" >Inspring post</a></li>
+                <li><a href = "https://rad-cocada-467288.netlify.app/" >ELP Mart</a></li>
+                <li><a href = "https://harmonious-chebakia-18a0a1.netlify.app/" >Birthday Invitation</a></li>
+                <li><a href = "https://teal-kheer-311e96.netlify.app/" >Messages Exchanges</a></li>
+                <li><a href = "https://legendary-klepon-c820aa.netlify.app/" >ABC Restaurant Menu</a></li>
+            </ol>
+        </div>
+
+        <div class = "card">
+            <h2>JavaScript Projects</h2>
+            <ol>
+                <li><a href = "https://guileless-kheer-d992ab.netlify.app/">Age</a></li>
+                <li><a href = "https://cerulean-granita-bc6c42.netlify.app/">Arrays</a></li>
+                <li><a href = "https://reliable-selkie-79c44b.netlify.app/">Calculator</a></li>
+                <li><a href = "https://stirring-salamander-3f88d3.netlify.app/">Change color</a></li>
+                <li><a href = "https://deft-gecko-7bc7bd.netlify.app/">Counter</a></li>
+                <li><a href = "https://gleeful-mandazi-f8532b.netlify.app/">Dynamic Manipulation</a></li>
+                <li><a href = "https://gleaming-sundae-0538e2.netlify.app/">Dynamic Task Board</a></li>
+                <li><a href = "https://statuesque-starburst-5ae278.netlify.app/">Login Page</a></li>
+                <li><a href = "https://tangerine-semifreddo-bce44d.netlify.app/">Student</a></li>
+            </ol>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy;  Hymavathy Chunduri</p>
+    </footer>
+</body>
+</html>
